@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Anytime Fitness | Trainers</title>
+  <link
+    href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"/>
+	<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg navbar-dark">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="index.html"> <img src="AnytimeFitness Logo.jpg" alt="Anytime Fitness Logo" width="40" height="40" class="me-3 rounded-circle"> Anytime Fitness</a>
+      <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#navmenu">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navmenu">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item">
+            <a href="index.html" class="nav-link">Home</a>
+          </li>
+          <li class="nav-item">
+            <a href="Trainers.html" class="nav-link active">Trainers</a>
+          </li>
+          <li class="nav-item">
+            <a href="Schedule.html" class="nav-link">Schedule</a>
+          </li>
+          <li class="nav-item">
+            <a href="Registration.html" class="nav-link">Register</a>
+          </li>
+          <li class="nav-item">
+            <a href="Contact.html" class="nav-link">Contact</a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Trainer Section -->
+  <section class="container py-5">
+    <h2 class="text-center mb-4"><b>Meet Our Trainers</b></h2>
+    <div class="row g-4">
+      <div class="col-md-4">
+        <div class="card text-center h-100">
+          <img
+            src="zumba1.jpg"
+            class="card-img-top"
+            alt="Alex"
+          />
+          <div class="card-body">
+            <h5 class="card-title"><b>Sara Tan</b></h5>
+            <p>Certified yoga instructor with 5 years of experience.</p>
+            <a href="Registration.html" class="btn btn-primary">Book with Sara</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-4">
+        <div class="card text-center h-100">
+          <img
+            src="https://images.pexels.com/photos/1552249/pexels-photo-1552249.jpeg"
+            class="card-img-top"
+            alt="Maya"
+          />
+          <div class="card-body">
+            <h5 class="card-title"><b>Shery Loius</b></h5>
+            <p>Zumba coach and nutrition advisor, energetic and motivating!</p>
+            <a href="Registration.html" class="btn btn-primary">Book with Shery</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-4">
+        <div class="card text-center h-100">
+          <img
+            src="https://images.pexels.com/photos/841130/pexels-photo-841130.jpeg"
+            class="card-img-top"
+            alt="John"
+          />
+          <div class="card-body">
+            <h5 class="card-title"><b>James Bon</b></h5>
+            <p>Personal trainer specialized in strength and endurance training.</p>
+            <a href="Registration.html" class="btn btn-primary">Book with James</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="text-white text-center py-3">
+    <p>
+      © 2025 Anytime Fitness All Seasons
+      <a href="Contact.html" class="text-info text-decoration-none">Contact Us</a>
+    </p>
+  </footer>
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script>
+  if ('serviceWorker' in navigator) {
+    navigator.serviceWorker.register('service-worker.js')
+      .then(() => console.log('Service Worker Registered'))
+      .catch(err => console.log('Service Worker Error:', err));
+  }
+</script>
+
+</body>
+</html>

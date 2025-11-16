@@ -1,0 +1,46 @@
+body {
+  font-family: 'Poppins', sans-serif;
+  background-color: #DBE9FA;
+}
+
+.hero {
+  background: url('https://images.pexels.com/photos/1954524/pexels-photo-1954524.jpeg') center/cover no-repeat;
+  color:white;
+  text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.7);
+  height: 80vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+}
+
+.navbar {
+  background-color: #000066 ;
+}
+
+.card {
+      border: none;
+      border-radius: 15px;
+      overflow: hidden;
+      box-shadow: 0 4px 15px rgba(0, 0, 0, 0.15);
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .card:hover {
+      transform: translateY(-8px);
+      box-shadow: 0 10px 25px rgba(0, 0, 0, 0.25);
+    }
+
+    .card img {
+      height: 250px;
+      object-fit: cover;
+      transition: transform 0.4s ease;
+    }
+
+    .card:hover img {
+      transform: scale(1.05);
+    }
+
+    footer {
+      background-color: #000066;
+    }
